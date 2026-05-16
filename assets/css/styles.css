@@ -80,12 +80,22 @@ body {
     height: 40px;
     border-radius: 50%;
     background-color: transparent;
-    transition: background-color 0.3s ease, transform 0.2s ease;
+    color: var(--text-primary);
+    transition: color 0.3s ease, transform 0.2s ease;
 }
 
-.social-links img {
+.social-links a:hover {
+    transform: scale(1.15);
+}
+
+.social-links svg {
     width: 27px;
     height: 27px;
+}
+
+.social-links svg.icon-linkedin {
+    width: 31px;
+    height: 31px;
 }
 
 /* Links */
