@@ -14,6 +14,12 @@ It's **100% open source** and built to be easy to tweak, whether you're just sta
 
 ---
 
+## Live
+
+**[kennedcandido.github.io/linkzy](https://kennedcandido.github.io/linkzy/)**
+
+---
+
 ## Getting Started
 
 1. Fork or download this repository
@@ -21,15 +27,5 @@ It's **100% open source** and built to be easy to tweak, whether you're just sta
 3. Edit `:root` in `assets/css/styles.css` to set your colors
 4. Edit the config block in `assets/js/main.js` to set your profile picture
 5. Deploy to GitHub Pages, Netlify, Vercel, or any static host
-
----
-
-## Branches
-
-| Branch | Purpose |
-|---|---|
-| `main` | Clean template — ready to fork and customize |
-| `pages` | Live demo — kenned.candido's own Linkzy |
-| `developer` | Development branch — work in progress |
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=1A1E22&height=85&section=footer"/>
