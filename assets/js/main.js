@@ -1,7 +1,7 @@
 /* Config */
 const useGithubAvatar = false; // true = GitHub avatar | false = local image
 const githubUsername = "kennedcandido";
-const localImagePath = "assets/images/profile.png";
+const localImagePath = "assets/images/profile.jpg";
 
 /* Profile picture */
 const profilePicture = document.getElementById("profile-picture");
@@ -46,3 +46,27 @@ if (container && !prefersReducedMotion && window.matchMedia("(pointer: fine)").m
         container.style.transform = "";
     });
 }
+
+/* Copy email to clipboard */
+document.querySelectorAll(".copy-btn").forEach((btn) => {
+    let resetTimer = null;
+
+    btn.addEventListener("click", async () => {
+        const value = btn.dataset.copy;
+        if (!value || !navigator.clipboard) return;
+
+        try {
+            await navigator.clipboard.writeText(value);
+            btn.classList.add("is-copied");
+            btn.setAttribute("aria-label", "Email copied");
+
+            if (resetTimer) window.clearTimeout(resetTimer);
+            resetTimer = window.setTimeout(() => {
+                btn.classList.remove("is-copied");
+                btn.setAttribute("aria-label", "Copy email address");
+            }, 2000);
+        } catch {
+            // Clipboard access denied or unavailable
+        }
+    });
+});

@@ -7,6 +7,7 @@
     <!-- Primary Meta -->
     <title>Kenned | Linkzy</title>
     <meta name="description" content="@kennedcandido — Back-end developer. Find all my links in one place.">
+    <link rel="canonical" href="https://kennedcandido.github.io/linkzy/">
     <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,6 +20,8 @@
     <meta property="og:title" content="Kenned | Linkzy">
     <meta property="og:description" content="@kennedcandido — Back-end developer. Find all my links in one place.">
     <meta property="og:image" content="https://kennedcandido.github.io/linkzy/assets/images/profile.png">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
     <meta property="og:site_name" content="Linkzy">
     <meta property="og:locale" content="en_US">
 
@@ -49,7 +52,7 @@
                   - localImagePath: path to your local image
             -->
             <div class="avatar-wrapper">
-                <img id="profile-picture" class="profile-picture" src="assets/images/profile.png" width="116" height="116" alt="Kenned's profile picture">
+                <img id="profile-picture" class="profile-picture" src="assets/images/profile.jpg" width="116" height="116" alt="Kenned's profile picture">
             </div>
 
             <h1 class="name">Kenned</h1>
@@ -81,7 +84,18 @@
         <!-- Main link list -->
         <main>
             <nav class="links" aria-label="Links">
-                <a href="mailto:kenned.candido@pm.me" class="link">E-MAIL</a>
+                <div class="link-group">
+                    <a href="mailto:kenned.candido@proton.me" class="link">E-MAIL</a>
+                    <button type="button" class="copy-btn" data-copy="kenned.candido@proton.me" aria-label="Copy email address" title="Copy email">
+                        <svg class="icon-copy" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                        </svg>
+                        <svg class="icon-check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                    </button>
+                </div>
                 <a href="https://www.youtube.com/@kenned.candido" class="link" target="_blank" rel="noopener noreferrer">YOUTUBE</a>
                 <a href="https://steamcommunity.com/id/kennedcandido/" class="link" target="_blank" rel="noopener noreferrer">STEAM</a>
                 <a href="https://discord.com/users/1100527402163126433" class="link" target="_blank" rel="noopener noreferrer">DISCORD</a>

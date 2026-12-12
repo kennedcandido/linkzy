@@ -278,10 +278,75 @@ main {
 }
 
 .link:focus-visible,
+.copy-btn:focus-visible,
 .social-links a:focus-visible,
 .footer-links a:focus-visible {
     outline: 2px solid var(--text-primary);
     outline-offset: 3px;
+}
+
+/* Email copy button */
+.link-group {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.link-group .link {
+    width: 100%;
+    padding-right: 52px;
+    padding-left: 52px;
+}
+
+.copy-btn {
+    position: absolute;
+    right: 12px;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background-color: rgba(255, 255, 255, 0.04);
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.copy-btn:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-color: rgba(227, 221, 213, 0.3);
+    color: var(--text-primary);
+}
+
+.copy-btn:active {
+    transform: scale(0.94);
+}
+
+.copy-btn svg {
+    width: 16px;
+    height: 16px;
+}
+
+.copy-btn .icon-check {
+    display: none;
+}
+
+.copy-btn.is-copied {
+    color: #8ce99a;
+    border-color: rgba(140, 233, 154, 0.35);
+    background-color: rgba(140, 233, 154, 0.1);
+}
+
+.copy-btn.is-copied .icon-copy {
+    display: none;
+}
+
+.copy-btn.is-copied .icon-check {
+    display: block;
 }
 
 /* Footer Links */
@@ -365,6 +430,7 @@ main {
     .profile-picture,
     .social-links a,
     .link,
+    .copy-btn,
     .footer-links a {
         transition: none;
     }
